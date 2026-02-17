@@ -253,12 +253,12 @@ const COUNTRIES = [
   { name: "Monaco", lat: 43.7384, lng: 7.4246, logos: [MonacoLogo] },
   { name: "Norway", lat: 60.472, lng: 8.4689, logos: [NorwayLogo] },
   { name: "Poland", lat: 51.9194, lng: 19.1451, logos: [PolandLogo] },
-  {
-    name: "Russia",
-    lat: 61.524,
-    lng: 105.3188,
-    logos: [RussiaLogo, RussiaLogo2],
-  },
+  // {
+  //   name: "Russia",
+  //   lat: 61.524,
+  //   lng: 105.3188,
+  //   logos: [RussiaLogo, RussiaLogo2],
+  // },
   { name: "Slovania", lat: 46.1512, lng: 14.9955, logos: [SlovaniaLogo] },
   { name: "Spain", lat: 40.4637, lng: -3.7492, logos: [SpainLogo] },
   {
@@ -303,7 +303,7 @@ const COUNTRIES = [
     lng: 113.9213,
     logos: [IndonesiaLogo, IndonesiaLogo2],
   },
-  { name: "Iran", lat: 32.4279, lng: 53.688, logos: [IranLogo] },
+  // { name: "Iran", lat: 32.4279, lng: 53.688, logos: [IranLogo] },
   { name: "Israel", lat: 31.0461, lng: 34.8516, logos: [IsraelLogo] },
   { name: "Japan", lat: 36.2048, lng: 138.2529, logos: [JapanLogo] },
   {

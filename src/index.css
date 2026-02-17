@@ -87,7 +87,35 @@ body {
     #05030a 100%
   );
   margin-top: 50px;
+
+
 }
+
+
+
+
+.map-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(
+    circle at 35% 45%,
+    #0f1e5a 0%,
+    #1e1b4b 30%,
+    #3b0a45 55%,
+    #5b1022 75%,
+    #05030a 100%
+  );
+  margin-top: 50px;
+
+  width: 100vw;
+margin-left: calc(50% - 50vw);
+margin-right: calc(50% - 50vw);
+
+}
+
+
+
 
 .globec {
   width: 900px;

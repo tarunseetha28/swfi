@@ -26,7 +26,8 @@ import dayOneImg from "./assets/dayone.svg";
 import dayTwoImg from "./assets/daytwo.svg";
 import dayThreeImg from "./assets/daythree.svg";
 import dayFourImg from "./assets/dayfour.svg";
-import Globe from "./components/Globe";
+  import Globe from "./components/Globe";
+import Map from "./components/Map";
 
 function App() {
   const targetDate = "2026-01-3T00:00:00";
@@ -162,6 +163,11 @@ function App() {
           <button className="cta-button">REQUEST AN INVITATION</button>
         </a>
       </FadeUp>
+       <div className="map-container">
+        <img src={globehead} alt="section-5-image" className="globec" />
+
+        <Map />
+      </div>
 
       <div className="globe-container">
         <img src={globehead} alt="section-5-image" className="globec" />
